@@ -237,9 +237,6 @@
         margin-bottom: calc(-1 * var(--hg-half));
         position: relative; z-index: 1;
       }
-      .testimonials {
-        padding-top: calc(var(--space-section-y) + var(--hg-half));
-      }
     }
 
     /* ── ABOUT ── */
@@ -847,6 +844,84 @@
       .services-preview .section-label,
       .space-peek-content .section-label { font-size: 12px; }
     }
+    /* ── STORYBRAND SECTIONS (problem, plan, proof, final links) ──
+       Light cream bands break up the dark page so each story beat reads
+       as its own moment. */
+    .sb-problem, .sb-plan {
+      background: var(--cream); color: var(--dark);
+      padding: var(--space-section-y) var(--space-page-x);
+    }
+    .sb-problem .section-label, .sb-plan .section-label { margin-bottom: 14px; color: var(--waves); }
+    .sb-h2 {
+      font-family: var(--serif); font-size: clamp(30px, 3.6vw, 48px);
+      font-weight: 400; line-height: 1.12; letter-spacing: -0.01em;
+      color: var(--dark); margin: 0 0 clamp(28px, 4vw, 44px); max-width: 720px;
+    }
+    .sb-problem-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .sb-problem-card {
+      background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 28px 26px; box-shadow: var(--shadow-sm);
+      border-top: 3px solid var(--space);
+    }
+    .sb-problem-card h3 { font-family: var(--sans); font-size: 18px; font-weight: 500; margin-bottom: 10px; color: var(--dark); }
+    .sb-problem-card p { font-size: 15.5px; font-weight: 300; line-height: 1.65; color: var(--mid); margin: 0; }
+
+    .sb-proof {
+      list-style: none; padding: 0; margin: 4px 0 28px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+    }
+    .sb-proof li {
+      border: 1px solid rgba(250,247,242,0.18); border-radius: var(--radius-sm);
+      padding: 14px 14px 12px; display: flex; flex-direction: column; gap: 4px;
+    }
+    .sb-proof strong { font-family: var(--serif); font-size: 24px; font-weight: 400; color: #ADCD52; line-height: 1.1; }
+    .sb-proof span { font-size: 13px; font-weight: 300; color: rgba(250,247,242,0.78); line-height: 1.4; }
+
+    .sb-steps {
+      list-style: none; padding: 0; margin: 0 0 40px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; counter-reset: none;
+    }
+    .sb-steps li { position: relative; padding-top: 8px; }
+    .sb-step-num {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--waves); color: var(--cream);
+      font-family: var(--serif); font-size: 22px; margin-bottom: 16px;
+    }
+    .sb-steps h3 { font-family: var(--sans); font-size: 19px; font-weight: 500; margin-bottom: 8px; color: var(--dark); }
+    .sb-steps p { font-size: 15.5px; font-weight: 300; line-height: 1.65; color: var(--mid); margin-bottom: 10px; }
+    .sb-step-link { font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--waves); text-decoration: none; font-weight: 500; }
+    .sb-step-link:hover { text-decoration: underline; }
+    .sb-plan-cta { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+    .sb-phone { font-size: 14px; color: var(--mid); text-decoration: none; }
+    .sb-phone:hover { color: var(--waves); text-decoration: underline; }
+
+    /* the hero gallery overhangs into the next section on desktop, so the
+       first story beat (problem) reserves that half-gallery of space */
+    @media (min-width: 901px) {
+      .sb-problem {
+        padding-top: calc(var(--space-section-y) + (min(1200px, 100vw) - 2 * var(--space-page-x)) * 7 / 32);
+      }
+    }
+
+    .sb-budget-grid { grid-template-columns: repeat(3, 1fr) !important; }
+    .sb-budget-grid .update-card { grid-column: auto !important; }
+    .sb-budget-grid .update-card .update-photo { aspect-ratio: 16 / 10 !important; }
+
+    .sb-final-links { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin-top: 22px; }
+    .sb-final-links a {
+      font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
+      color: rgba(250,247,242,0.85); text-decoration: none;
+    }
+    .sb-final-links a:hover { color: #ADCD52; }
+
+    @media (max-width: 900px) {
+      .sb-problem-grid, .sb-steps { grid-template-columns: 1fr; gap: 18px; }
+    }
+    @media (max-width: 640px) {
+      .sb-proof { grid-template-columns: 1fr; }
+      .sb-budget-grid { grid-template-columns: none !important; }
+    }
   </style>
 <script>window.Mangomint = window.Mangomint || {}; window.Mangomint.CompanyId = 814946;</script><script src="https://booking.mangomint.com/app.js" async></script>
   <!-- og:social (auto) -->
@@ -971,10 +1046,10 @@
     <div class="hero-content">
       <span class="hero-chip">Durham, NC</span>
       <h1>Feel at home<br>in <span class="accent">your own body</span>.</h1>
-      <p>Durham's award winning spa and wellness center, a safe, welcoming space for massage, skincare, and more.</p>
+      <p>Massage, skincare, and bodywork in Downtown Durham, from a team that listens first. No pressure, no upsells, no judgment.</p>
       <div class="hero-actions">
         <a class="btn-hero" href="https://booking.mangomint.com/814946" target="_blank">Book Now</a>
-        <a class="hero-link" href="services">Explore Services →</a>
+        <a class="hero-link" href="#how-it-works">How It Works ↓</a>
       </div>
     </div>
     <div class="hero-gallery">
@@ -1012,11 +1087,90 @@
   </div>
 </section>
 
+<!-- PROBLEM (StoryBrand) -->
+<section class="sb-problem">
+  <div class="section-inner">
+    <p class="section-label">Sound familiar?</p>
+    <h2 class="sb-h2">Your body's been carrying a lot.</h2>
+    <div class="sb-problem-grid">
+      <div class="sb-problem-card">
+        <h3>Tension that won't let go</h3>
+        <p>Tight shoulders, a clenched jaw, skin that's acting up, stress that settles into your back and stays there.</p>
+      </div>
+      <div class="sb-problem-card">
+        <h3>Spas that don't feel made for you</h3>
+        <p>Not knowing what to book, worrying about being judged, or bracing yourself for the upsell.</p>
+      </div>
+      <div class="sb-problem-card">
+        <h3>Care that feels out of reach</h3>
+        <p>Wellness gets priced and marketed like a luxury, not something you're allowed to need.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDE (StoryBrand): empathy + authority -->
+<section class="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-image">
+        <img loading="lazy" src="assets/img/about-eye-pillow-treatment.webp" width="1200" height="1800"
+          alt="Client resting with a warm eye pillow during a treatment at Auroraflow" style="object-position: center 60%" />
+      </div>
+      <div class="about-text">
+        <span class="about-eyebrow">Queerly Owned &amp; Operated</span>
+        <h2><span class="about-h2-light">They say wellness is a luxury.</span><strong>We believe it's a human right.</strong></h2>
+        <p>We built Auroraflow for everyone who has ever felt out of place in a wellness space. Our therapists check in, explain what they're doing, and work with <em>your</em> body, not a script.</p>
+        <ul class="sb-proof">
+          <li><strong>400+</strong><span>five-star Google reviews</span></li>
+          <li><strong>Best of</strong><span>Durham &amp; the Triangle 2025</span></li>
+          <li><strong>HSA/FSA</strong><span>eligible services</span></li>
+        </ul>
+        <p>We try to be upfront about the choices we make, why we make them, and where we're still learning. <a href="values" style="text-decoration:underline">Read our values letter</a>.</p>
+        <div class="about-cta-row">
+          <a class="btn-outline" href="about">Learn More About Us</a>
+          <img class="about-badge" src="assets/img/695d02be17e983c000368553_Best-of-25.webp" width="260" height="201" alt="Best of Durham and INDY Best of the Triangle 2025" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN (StoryBrand) -->
+<section class="sb-plan" id="how-it-works">
+  <div class="section-inner">
+    <p class="section-label">How it works</p>
+    <h2 class="sb-h2">Feeling better is three steps away.</h2>
+    <ol class="sb-steps">
+      <li>
+        <span class="sb-step-num">1</span>
+        <h3>Choose your service</h3>
+        <p>Browse massage, skincare, and bodywork. Not sure? Call us and we'll help you pick.</p>
+        <a class="sb-step-link" href="services">Explore services →</a>
+      </li>
+      <li>
+        <span class="sb-step-num">2</span>
+        <h3>Tell us what you need</h3>
+        <p>Every session starts with a conversation: what hurts, what you prefer, and what you're nervous about.</p>
+      </li>
+      <li>
+        <span class="sb-step-num">3</span>
+        <h3>Leave feeling like yourself</h3>
+        <p>Walk out lighter, with simple tips to keep feeling good between visits.</p>
+      </li>
+    </ol>
+    <div class="sb-plan-cta">
+      <a class="btn-hero" href="https://booking.mangomint.com/814946" target="_blank">Book Your Visit</a>
+      <a class="sb-phone" href="tel:+19192299555">or call (919) 229-9555</a>
+    </div>
+  </div>
+</section>
+
 <!-- TESTIMONIALS -->
 <section class="testimonials">
   <div class="testimonials-inner">
     <div class="testimonials-header">
-      <h2>Love letters <em>from clients</em></h2>
+      <h2>What happens <em>after you book</em></h2>
       <a class="reviews-google-link" href="https://www.google.com/search?q=Auroraflow+Durham+NC+reviews" target="_blank" rel="noopener">400+ five-star reviews on Google</a>
     </div>
     <div class="testimonials-track-mask">
@@ -1106,63 +1260,11 @@
   </div>
 </section>
 
-<!-- ABOUT -->
-<section class="about">
-  <div class="section-inner">
-    <div class="about-grid">
-      <div class="about-image">
-        <img loading="lazy" src="assets/img/about-eye-pillow-treatment.webp" width="1200" height="1800"
-          alt="Client resting with a warm eye pillow during a treatment at Auroraflow" style="object-position: center 60%" />
-      </div>
-      <div class="about-text">
-        <span class="about-eyebrow">Queerly Owned &amp; Operated</span>
-        <h2><span class="about-h2-light">They say wellness is a luxury.</span><strong>We believe it's a human right.</strong></h2>
-        <p>Auroraflow was built on the premise that everyone deserves a safe, affirming space for self-care.</p>
-        <p>Based in Downtown Durham, our staff is dedicated to deep, compassionate client care while striving to support our broader community through events, partnerships, and socially conscious initiatives. We do our best to address financial barriers via our <a href="community-fund" style="text-decoration:underline">Community Fund</a> and our <a href="pay-what-you-can" style="text-decoration:underline">Pay What You Can Days</a>, as well as <a href="memberships" style="text-decoration:underline">memberships</a> for both individuals and businesses.</p>
-        <p>We try to be upfront about the choices we make, why we make them, and where we're still learning. <a href="values" style="text-decoration:underline">Read our values letter</a>.</p>
-        <div class="about-cta-row">
-          <a class="btn-outline" href="about">Learn More About Us</a>
-          <img class="about-badge" src="assets/img/695d02be17e983c000368553_Best-of-25.webp" width="260" height="201" alt="Best of Durham and INDY Best of the Triangle 2025" />
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- NEW FACES -->
-<section class="new-faces">
-  <div class="new-faces-inner">
-    <div class="new-faces-head">
-      <p class="section-label">New Faces</p>
-      <h2>Say hello to our newest team members</h2>
-      <a class="btn-outline" href="team">Meet the Full Team →</a>
-    </div>
-    <div class="new-faces-row">
-      <a class="new-face" href="team/jocelyn-glover" style="--new-face-ring:#ADCD52">
-        <div class="new-face-photo"><img src="assets/img/jocelyn-glover-headshot-2026.webp" width="1200" height="1200" alt="Jocelyn Glover" loading="lazy" /></div>
-        <span class="new-face-name">Jocelyn Glover</span>
-        <span class="new-face-role">Massage Therapist</span>
-      </a>
-      <a class="new-face" href="team/eri-pinto" style="--new-face-ring:#12736D">
-        <div class="new-face-photo"><img src="assets/img/eri-pinto-headshot-2026.webp" width="1200" height="1200" alt="Eri Pinto" loading="lazy" /></div>
-        <span class="new-face-name">Eri Pinto</span>
-        <span class="new-face-role">Massage Therapist</span>
-      </a>
-      <a class="new-face" href="team/maya-freelon" style="--new-face-ring:#BA7EC9">
-        <div class="new-face-photo"><img src="assets/img/maya-freelon-headshot-2026.webp" width="1200" height="1200" alt="Maya Freelon" loading="lazy" /></div>
-        <span class="new-face-name">Maya Freelon</span>
-        <span class="new-face-role">Massage Therapist</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-
 <!-- FEATURED SERVICES PREVIEW -->
 <section class="services-preview">
   <div class="section-inner">
     <div class="services-preview-head">
-      <h2 class="services-preview-title">Featured Services</h2>
+      <h2 class="services-preview-title">Start with what your body needs</h2>
       <a class="btn-outline" href="services">View All Services →</a>
     </div>
     <div class="services-grid">
@@ -1217,13 +1319,13 @@
   </div>
 </section>
 
-<!-- WHAT'S NEW -->
+<!-- AFFORDABILITY (StoryBrand "agreement plan": removes the cost objection) -->
 <section class="announcements">
   <div class="section-inner">
     <div class="updates-head">
       <div>
-        <p class="section-label">What's New</p>
-        <h2>See news &amp; updates</h2>
+        <p class="section-label">Care that fits your budget</p>
+        <h2>Wellness is for everyone. We mean it.</h2>
       </div>
       <a class="updates-follow-cta" href="https://www.instagram.com/auroraflowmassage/" target="_blank" rel="noopener">
         <span class="ig-mark" aria-hidden="true">
@@ -1232,18 +1334,7 @@
         <span>Follow @auroraflowmassage →</span>
       </a>
     </div>
-    <div class="updates-grid">
-      <div class="update-card">
-        <div class="update-photo">
-          <img loading="lazy" src="assets/img/maya-freelon-lifestyle-2026-2.webp" width="1200" height="1200" alt="Maya Freelon working with a client on the massage table" style="object-position:center top" />
-        </div>
-        <div class="update-card-body">
-          <span class="announcement-eyebrow">New Add-On</span>
-          <h3>Sound Therapy with Maya</h3>
-          <p>Deepen relaxation and encourage energy flow by adding sound therapy to any session with Maya. Sound therapy tools include tuning forks, chimes, and more.</p>
-          <a class="announcement-link" href="team/maya-freelon">Meet Maya →</a>
-        </div>
-      </div>
+    <div class="updates-grid sb-budget-grid">
       <div class="update-card">
         <div class="update-photo">
           <img loading="lazy" src="assets/img/space-reception.webp" width="900" height="506" alt="Auroraflow reception space" />
@@ -1288,32 +1379,25 @@
           <a class="announcement-link" href="community-fund">Learn More →</a>
         </div>
       </div>
-      <div class="update-card">
-        <div class="update-photo">
-          <img loading="lazy" src="assets/img/elderly-couple-smiling.jpg" width="800" height="450" alt="Happy older couple at Auroraflow" />
-        </div>
-        <div class="update-card-body">
-          <span class="announcement-eyebrow">Policy</span>
-          <h3>Dementia &amp; cognitive conditions policy</h3>
-          <p>To protect client safety, practitioner safety, and ensure clear consent, we've added a new policy for clients with dementia, Alzheimer's, or other cognitive conditions.</p>
-          <a class="announcement-link" href="policies">View Policies →</a>
-        </div>
-      </div>
     </div>
   </div>
 </section>
 
-<!-- SEE OUR SPACE -->
+<!-- STAKES + SUCCESS + FINAL CTA (StoryBrand) -->
 <section class="space-peek">
   <div class="space-peek-bg">
     <img loading="lazy" src="assets/img/63989d6c19252735e3124266_FullSizeRender.webp" width="1600" height="900" alt="Massage room with rainbow mural at Auroraflow" />
   </div>
   <div class="space-peek-overlay"></div>
   <div class="space-peek-content">
-    <p class="section-label">Our Space</p>
-    <h2>Step inside<br><em>before you arrive.</em></h2>
-    <p>Warm rooms, natural light, and a team that makes you feel at home.</p>
-    <a class="btn-hero" href="https://maps.app.goo.gl/GKhtkFqhU2D4HyRr8" target="_blank" rel="noopener noreferrer">View Our Space &rarr;</a>
+    <p class="section-label">Your hour is waiting</p>
+    <h2>Tension you ignore<br><em>doesn't go away.</em></h2>
+    <p>Picture sleeping through the night, turning your head without wincing, and having one hour a week that's just for you.</p>
+    <a class="btn-hero" href="https://booking.mangomint.com/814946" target="_blank">Book Now</a>
+    <div class="sb-final-links">
+      <a href="https://maps.app.goo.gl/GKhtkFqhU2D4HyRr8" target="_blank" rel="noopener noreferrer">Step inside our space →</a>
+      <a href="tel:+19192299555">Questions? (919) 229-9555</a>
+    </div>
   </div>
 </section>
 

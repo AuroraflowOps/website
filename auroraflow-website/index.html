@@ -52,7 +52,7 @@
     .hero-bg::after {
       content: ""; position: absolute; inset: 0;
       background:
-        linear-gradient(100deg, rgba(12,14,29,0.94) 0%, rgba(12,14,29,0.74) 32%, rgba(12,14,29,0.3) 56%, rgba(12,14,29,0.08) 78%, transparent 100%),
+        linear-gradient(100deg, rgba(12,14,29,0.96) 0%, rgba(12,14,29,0.9) 34%, rgba(12,14,29,0.62) 54%, rgba(12,14,29,0.12) 76%, transparent 100%),
         linear-gradient(to bottom, rgba(12,14,29,0.15) 0%, transparent 26%, rgba(12,14,29,0.55) 100%);
     }
     /* icon + stacked two-line label, no pill/border — a mark, not a button.
@@ -107,7 +107,10 @@
       font-family: var(--serif);
       font-size: clamp(44px, 5.6vw, 84px);
       font-weight: 400; color: #ffffff; line-height: 1.06;
-      letter-spacing: -0.02em; margin-bottom: 18px;
+      letter-spacing: -0.01em; margin-bottom: 18px;
+      /* Poiret One ships in one hairline weight; a thin stroke in the text's
+         own color thickens it so the headline reads over the photo */
+      -webkit-text-stroke: 0.022em currentColor;
     }
     .hero-content h1 .accent {
       /* a small trailing pad keeps the last glyph's slant from getting
@@ -115,13 +118,13 @@
          background-clip:text; kept as inline (not inline-block) so the
          phrase can still wrap normally on narrow screens */
       padding-right: 0.1em;
-      background: linear-gradient(115deg, #ADCD52, #52BCA3);
+      background: linear-gradient(115deg, #C4E06A, #6FD6BD);
       -webkit-background-clip: text; background-clip: text; color: transparent;
     }
     .hero-content p {
-      font-size: clamp(16px, 1.5vw, 18px); font-weight: 300;
-      color: rgba(250,247,242,0.78); line-height: 1.7;
-      margin-bottom: 26px; max-width: 460px;
+      font-size: clamp(18px, 1.5vw, 20px); font-weight: 400;
+      color: #faf7f2; line-height: 1.6;
+      margin-bottom: 26px; max-width: 560px; text-wrap: balance;
     }
     .hero-actions {
       display: flex; align-items: center; justify-content: flex-start; gap: 22px; flex-wrap: wrap;
@@ -206,7 +209,7 @@
       .hero-bg img { object-position: 70% 25%; }
       .hero-bg::after {
         background:
-          linear-gradient(to bottom, rgba(12,14,29,0.92) 0%, rgba(12,14,29,0.6) 38%, rgba(12,14,29,0.2) 60%, transparent 75%),
+          linear-gradient(to bottom, rgba(12,14,29,0.92) 0%, rgba(12,14,29,0.84) 56%, rgba(12,14,29,0.45) 72%, transparent 88%),
           linear-gradient(to top, rgba(12,14,29,0.5) 0%, transparent 20%);
       }
       .hg-frame { aspect-ratio: 4 / 3; }
@@ -811,12 +814,12 @@
     }
 
     .hero-link {
-      font-family: var(--sans); font-size: 12px; font-weight: 400;
-      letter-spacing: 0.1em; text-transform: uppercase;
-      color: rgba(250,247,242,0.72); text-decoration: none;
+      font-family: var(--sans); font-size: 14px; font-weight: 500;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      color: #faf7f2; text-decoration: none;
       transition: color 0.2s; white-space: nowrap;
     }
-    .hero-link:hover { color: rgba(250,247,242,0.85); }
+    .hero-link:hover { color: #ADCD52; }
 
     @media (max-width: 540px) {
       .hero-actions { flex-direction: column; align-items: flex-start; gap: 14px; }
@@ -836,7 +839,6 @@
        Bump secondary/body copy on phones so nothing reads too small.
        Headlines and buttons are already fluid, so they're left as-is. */
     @media (max-width: 600px) {
-      .hero-content p        { font-size: 16.5px; }
       .service-info p        { font-size: 16px; }
       .service-info h3       { font-size: 21px; }
       .service-price         { font-size: 14px; }

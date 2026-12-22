@@ -53,7 +53,7 @@
       font-size: 11px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase;
       background: rgba(18,115,109,0.1); color: var(--waves);
     }
-    .impact-grid { display: grid; grid-template-columns: repeat(3, 1fr) 1.15fr; gap: 16px; }
+    .impact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
     .impact-tile {
       padding: 26px 24px; border-radius: var(--radius); background: var(--warm-white);
       border: 1px solid var(--border); display: flex; flex-direction: column; gap: 8px;
@@ -62,7 +62,7 @@
     .impact-type { font-size: 14.5px; color: var(--mid); line-height: 1.5; flex: 1; }
     .impact-type b { font-weight: 500; font-size: 10.5px; letter-spacing: 0.12em; color: var(--waves); margin-right: 4px; }
     .status { align-self: flex-start; font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; padding: 4px 10px; border-radius: 100px; background: rgba(18,115,109,0.1); color: var(--waves); }
-    .impact-total { background: var(--deep); border-color: var(--deep); }
+    .impact-total { grid-column: 1 / -1; text-align: center; background: var(--deep); border-color: var(--deep); }
     .impact-total .impact-amt { color: var(--cream); }
     .impact-total .impact-type { color: rgba(250,247,242,0.8); }
     .impact-foot { text-align: center; margin-top: 20px; font-size: 13px; color: var(--muted); }
@@ -218,7 +218,7 @@
     </div>
     <div class="impact-grid">
       <div class="impact-tile">
-        <div class="impact-amt">$2,305</div>
+        <div class="impact-amt">$2,945</div>
         <div class="impact-type">Pay What You Can Day discounts</div>
       </div>
       <div class="impact-tile">
@@ -229,12 +229,16 @@
         <div class="impact-amt">$800</div>
         <div class="impact-type">Gift card donations</div>
       </div>
+      <div class="impact-tile">
+        <div class="impact-amt">$250</div>
+        <div class="impact-type">Chair massage donations</div>
+      </div>
       <div class="impact-tile impact-total">
-        <div class="impact-amt">$4,183</div>
+        <div class="impact-amt">$5,073</div>
         <div class="impact-type">Total so far</div>
       </div>
     </div>
-    <p class="impact-foot">January 1 – December 21, 2026 &nbsp;·&nbsp; Last updated <time datetime="2026-12-21">December 21, 2026</time><br>December Pay What You Can days are not yet included.</p>
+    <p class="impact-foot">January 1 – December 22, 2026 &nbsp;·&nbsp; Last updated <time datetime="2026-12-22">December 22, 2026</time></p>
   </div>
 </section>
 

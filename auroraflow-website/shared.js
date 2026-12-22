@@ -281,8 +281,9 @@
 })();
 
 /* ── Gift card banner ──
-   Bar above the nav (home page only): general, evergreen gift card message
-   with a link to buy. No discount or dates. Formerly the Holiday Gift Card
+   Bar above the nav (home page only): general gift card message with a link
+   to buy, no discount. Shows a holiday line through Dec 25, 2026, then an
+   evergreen line from Dec 26 on. Formerly the Holiday Gift Card
    Special banner, before that the Seasonal Fresh Orchard Facial banner, and before that the Express Massage, Weekday
    Massage + Skin Care and Hormonal Facials banners — repurposed in place so the
    slide-down/dismiss/nav-offset mechanics stay untouched. Slides down 5s
@@ -295,6 +296,7 @@
 
   var DISMISS_KEY = 'wp-gift-card-banner-dismissed';
   var GIFT_URL = 'https://clients.mangomint.com/gift-cards/814946';
+  var HOLIDAY_ENDS = new Date(2026, 11, 26); /* midnight Dec 26, 2026 local */
   var BOOK_URL = 'https://booking.mangomint.com/814946';
 
   function sessionDismissed() {
@@ -368,9 +370,12 @@
     banner.className = 'weekday-promo-banner';
     banner.setAttribute('role', 'region');
     banner.setAttribute('aria-label', 'Gift cards');
+    var holiday = new Date() < HOLIDAY_ENDS;
     banner.innerHTML =
-      '<strong>Give the gift of feeling at home</strong>' +
-      '<span>Auroraflow gift cards are available online.</span>' +
+      '<strong>' + (holiday ? 'Holiday shopping, done.' : 'Give the gift of flow.') + '</strong>' +
+      '<span>' + (holiday
+        ? 'Buy an Auroraflow gift card online.'
+        : 'Auroraflow gift cards for massage, skincare, and more.') + '</span>' +
       '<a class="wp-link-btn" href="' + GIFT_URL + '" target="_blank" rel="noopener">Buy a Gift Card →</a>' +
       '<button type="button" class="wp-close" aria-label="Dismiss gift card banner">×</button>';
     document.body.insertBefore(banner, document.body.firstChild);

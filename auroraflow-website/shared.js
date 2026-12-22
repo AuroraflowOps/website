@@ -280,12 +280,10 @@
   }
 })();
 
-/* ── Holiday gift card special promo banner ──
-   Site-wide bar above the nav (home page only): announces the annual
-   Holiday Gift Card Special ($250 card for $225, $500 card for $450),
-   which begins Nov 27, 2026. The headline says "begins November 27th"
-   until that date and "is here" from then on. Formerly the Seasonal Fresh
-   Orchard Facial banner, and before that the Express Massage, Weekday
+/* ── Gift card banner ──
+   Bar above the nav (home page only): general, evergreen gift card message
+   with a link to buy. No discount or dates. Formerly the Holiday Gift Card
+   Special banner, before that the Seasonal Fresh Orchard Facial banner, and before that the Express Massage, Weekday
    Massage + Skin Care and Hormonal Facials banners — repurposed in place so the
    slide-down/dismiss/nav-offset mechanics stay untouched. Slides down 5s
    after the page loads so it doesn't compete with the hero on first paint,
@@ -295,9 +293,8 @@
 (function () {
   if (!/^\/(index\.html)?$/.test(location.pathname)) return; /* home page only */
 
-  var DISMISS_KEY = 'wp-holiday-gift-card-promo-dismissed';
+  var DISMISS_KEY = 'wp-gift-card-banner-dismissed';
   var GIFT_URL = 'https://clients.mangomint.com/gift-cards/814946';
-  var STARTS_ON = new Date(2026, 10, 27); /* midnight Nov 27, 2026 local */
   var BOOK_URL = 'https://booking.mangomint.com/814946';
 
   function sessionDismissed() {
@@ -364,22 +361,18 @@
     if (trigger) openModal();
   });
 
-  function addHolidayGiftCardPromo() {
+  function addGiftCardBanner() {
     if (sessionDismissed() || document.querySelector('.weekday-promo-banner')) return;
 
     var banner = document.createElement('div');
     banner.className = 'weekday-promo-banner';
     banner.setAttribute('role', 'region');
-    banner.setAttribute('aria-label', 'Holiday gift card special');
-    var started = new Date() >= STARTS_ON;
+    banner.setAttribute('aria-label', 'Gift cards');
     banner.innerHTML =
-      '<strong>' + (started
-        ? 'Our annual Holiday Gift Card Special is here!'
-        : 'Our annual Holiday Gift Card Special begins November 27th!') + '</strong>' +
-      '<span>$250 gift card for $225 · $500 gift card for $450</span>' +
-      '<a class="wp-link-btn" href="' + GIFT_URL + '" target="_blank" rel="noopener">' +
-        (started ? 'Buy a Gift Card →' : 'Gift Cards →') + '</a>' +
-      '<button type="button" class="wp-close" aria-label="Dismiss holiday gift card special">×</button>';
+      '<strong>Give the gift of Auroraflow</strong>' +
+      '<span>Gift cards never expire and can be used for any service.</span>' +
+      '<a class="wp-link-btn" href="' + GIFT_URL + '" target="_blank" rel="noopener">Buy a Gift Card →</a>' +
+      '<button type="button" class="wp-close" aria-label="Dismiss gift card banner">×</button>';
     document.body.insertBefore(banner, document.body.firstChild);
 
     var root = document.documentElement;
@@ -407,9 +400,9 @@
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', addHolidayGiftCardPromo);
+    document.addEventListener('DOMContentLoaded', addGiftCardBanner);
   } else {
-    addHolidayGiftCardPromo();
+    addGiftCardBanner();
   }
 })();
 

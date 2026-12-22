@@ -369,7 +369,7 @@
     banner.setAttribute('role', 'region');
     banner.setAttribute('aria-label', 'Gift cards');
     banner.innerHTML =
-      '<strong>Give the gift of feeling at home in your body</strong>' +
+      '<strong>Give the gift of feeling at home</strong>' +
       '<span>Auroraflow gift cards are available online.</span>' +
       '<a class="wp-link-btn" href="' + GIFT_URL + '" target="_blank" rel="noopener">Buy a Gift Card →</a>' +
       '<button type="button" class="wp-close" aria-label="Dismiss gift card banner">×</button>';

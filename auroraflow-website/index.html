@@ -27,7 +27,7 @@
        pride-hallway background, above a large rounded service gallery that
        crossfades between treatments every ~7.5s. The real award badge
        (Best of Durham + INDY star composite) overlays the gallery's top
-       right; the review-proof pill overlaps its bottom-left edge. Section
+       right; the review count sits in the eyebrow chip. Section
        root stays .home-hero so shared.js's `section.hero` sparkle injection
        never fires over photography. */
     .home-hero {
@@ -95,14 +95,15 @@
     }
     .hero-chip {
       display: inline-block;
-      font-family: var(--sans); font-size: 11.5px; font-weight: 500;
-      letter-spacing: 0.1em; text-transform: uppercase;
-      color: rgba(250,247,242,0.9);
+      font-family: var(--sans); font-size: 14px; font-weight: 500;
+      letter-spacing: 0.02em;
+      color: #faf7f2;
       background: rgba(250,247,242,0.09);
       border: 1px solid rgba(250,247,242,0.2);
       padding: 6px 13px; border-radius: 8px;
       margin-bottom: 22px;
     }
+    .hero-stars { color: #FBBC04; letter-spacing: 0.14em; margin-right: 6px; }
     .hero-content h1 {
       font-family: var(--serif);
       font-size: clamp(44px, 5.6vw, 84px);
@@ -185,19 +186,6 @@
       filter: drop-shadow(0 6px 18px rgba(5,3,12,0.55));
       pointer-events: none;
     }
-    /* review-proof pill overlapping the gallery's bottom-left edge */
-    .hg-proof {
-      position: absolute; left: clamp(16px, 3vw, 36px); bottom: -22px; z-index: 4;
-      display: inline-flex; align-items: center; gap: 12px;
-      padding: 14px 22px;
-      background: #14162a;
-      border: 1px solid rgba(250,247,242,0.18);
-      border-radius: 14px;
-      box-shadow: 0 18px 44px rgba(5,3,12,0.55);
-      font-family: var(--sans); font-size: 13px; color: rgba(250,247,242,0.85);
-    }
-    .hg-proof .hg-stars { color: #FBBC04; font-size: 12px; letter-spacing: 2.5px; }
-    .hg-proof .hg-divider { width: 1px; height: 16px; background: rgba(250,247,242,0.25); }
 
     /* ── HERO — MOBILE (≤900px) ──
        Text now runs full-width (no side-by-side split like desktop), so it
@@ -214,10 +202,6 @@
       }
       .hg-frame { aspect-ratio: 4 / 3; }
       .hg-badge { top: 12px; right: 12px; height: 56px; }
-      .hg-proof {
-        left: 16px; bottom: -20px;
-        padding: 11px 16px; font-size: 12px; gap: 9px;
-      }
     }
 
     /* ── HERO — DESKTOP OVERHANG (≥901px) ──
@@ -971,7 +955,7 @@
       <span class="hero-fsa-badge-text"><strong>HSA/FSA</strong><span>Eligible</span></span>
     </span>
     <div class="hero-content">
-      <span class="hero-chip">Durham, NC</span>
+      <span class="hero-chip"><span class="hero-stars" aria-hidden="true">★★★★★</span> 400+ five-star reviews</span>
       <h1>Wellness for<br>the <span class="accent">rest of us</span>.</h1>
       <p>Sore back? Moody skin? Brain that won't switch off? We take care of all that, and all of who you are. Massage, skincare, and more in downtown Durham.</p>
       <div class="hero-actions">
@@ -1004,11 +988,6 @@
           <img src="assets/img/svc-facial-treatments.webp" width="900" height="900" alt="Facial treatment at Auroraflow" loading="lazy">
         </a>
         <img class="hg-badge" src="assets/img/695d02be17e983c000368553_Best-of-25.webp" width="260" height="201" alt="Best Massage in the Triangle">
-      </div>
-      <div class="hg-proof">
-        <span class="hg-stars">★★★★★</span>
-        <span class="hg-divider" aria-hidden="true"></span>
-        <span>400+ five-star reviews</span>
       </div>
     </div>
   </div>

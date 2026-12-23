@@ -30,9 +30,12 @@
     .reflect { background: var(--deep); }
     .reflect h2, .reflect h3 { color: var(--cream); }
     .reflect p { color: rgba(250,247,242,0.9); }
-    .stand { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 40px clamp(40px, 7vw, 96px); }
-    .stand h3 { font-size: 27px; margin-bottom: 8px; }
-    .reflect .invite { max-width: 760px; margin-top: 48px; padding-top: 32px; border-top: 1px solid rgba(250,247,242,0.25); font-size: 17.5px; }
+    .reflect .intro { max-width: 760px; font-size: 17.5px; }
+    .reflect .gets > div { border-color: rgba(250,247,242,0.25); padding: 16px 0; }
+    .reflect .gets { border-bottom: 1px solid rgba(250,247,242,0.25); }
+    .reflect .gets dt { color: var(--cream); }
+    .reflect .gets dd { color: rgba(250,247,242,0.9); }
+    .reflect .invite { max-width: 760px; padding-top: 32px; font-size: 17.5px; }
     .reflect .cite { margin-top: 16px; }
     .reflect a:not([class]) { color: var(--accent); }
 
@@ -62,7 +65,7 @@
 
     @media (max-width: 860px) {
       .why { grid-template-columns: 1fr; }
-      .role, .stand, .gets > div { grid-template-columns: 1fr; }
+      .role, .gets > div { grid-template-columns: 1fr; }
       .role .btn-outline { justify-self: start; }
     }
   </style>
@@ -140,8 +143,8 @@
   </div>
   <div class="page-hero-content">
     <p class="section-label">Careers</p>
-    <h1>You're good at this.<br><em>You should be treated that way.</em></h1>
-    <p>Auroraflow is a queer-owned massage and skincare center in downtown Durham. We're always looking for talented wellness providers and staff.</p>
+    <h1>Come work <em>with us.</em></h1>
+    <p>We're a queer-owned wellness center in downtown Durham, and we're always looking for talented people who share our values.</p>
     <div class="page-hero-actions">
       <a class="btn-light" href="careers#roles">See Roles</a>
       <a class="btn-ghost" href="careers#apply">How to Apply</a>
@@ -154,9 +157,9 @@
 <section class="sec warm">
   <div class="sec-inner why">
     <div>
-      <h2>Care for the people <em>who give it</em></h2>
-      <p>Maybe you're overbooked. Maybe you rarely see the same client twice. Maybe you're one person at work and another at home.</p>
-      <p>We built Auroraflow to be a better place for providers of all kinds to do this work.</p>
+      <h2>Why we built <em>Auroraflow</em></h2>
+      <p>We wanted a wellness space that felt like it was actually made for our community. That includes the people who work here.</p>
+      <p>Too many spas overbook their providers and expect them to leave who they are at the door. We want you to have time between clients, get to know the people you see, and be yourself at work.</p>
     </div>
     <img src="assets/img/64e67a8cbf913d0e30ae9d25_Auroraflow-Massage-Pronouns-Workplace-LGBTQ-Business.webp" width="1200" height="1297" alt="A ceramic bowl of colorful pronoun pins at Auroraflow" loading="lazy" />
   </div>
@@ -166,29 +169,31 @@
 <section class="sec reflect">
   <div class="sec-inner">
     <h2>What we <em>stand for</em></h2>
-    <ul class="stand">
-      <li><h3>Wellness is a human right.</h3><p>It shouldn't depend on what you can afford or whether you fit someone's idea of who deserves care.</p></li>
-      <li><h3>You belong here as you are.</h3><p>Nobody should have to apologize for their body or explain their identity. That includes our team.</p></li>
-      <li><h3>Fairness starts with us.</h3><p>We can't stand against racism, classism, and exploitation in wellness and then repeat them with our own staff.</p></li>
-      <li><h3>We'd rather be honest than perfect.</h3><p>We won't get everything right, and we want to hear when you see it differently.</p></li>
-    </ul>
-    <p class="invite">If you believe these things too, we want to meet you. Building a team that reflects our community is a priority. We'd especially love to hear from you if you're queer, trans, Black, Indigenous, Latine, or a person of color.</p>
-    <p class="cite"><a href="values">Read our full values</a></p>
+    <p class="intro">We believe wellness is a human right, and that care should be accessible, affirming, and rooted in dignity. We also know we can't push back on wellness systems built on racism, classism, and exploitation while recreating those same dynamics inside our own walls.</p>
+    <dl class="gets">
+      <div><dt>Be Respectful</dt><dd>We are kind to those around us, even if we don't share the same views or opinions.</dd></div>
+      <div><dt>Be Bold</dt><dd>We maintain the courage to take on difficult challenges that further our mission.</dd></div>
+      <div><dt>Be Intentional</dt><dd>We focus on our "why" and strive to be purposeful in both word and action.</dd></div>
+      <div><dt>Be Inclusive</dt><dd>We make investments in ensuring that we provide accessible and welcoming spaces and services.</dd></div>
+      <div><dt>Be YOU</dt><dd>We show up as our authentic selves, and encourage you to do the same.</dd></div>
+    </dl>
+    <p class="invite">Building a team that reflects our community is a priority for us. We'd especially love to hear from you if you're queer, trans, Black, Indigenous, Latine, or a person of color.</p>
+    <p class="cite"><a href="values">Read our values letter</a></p>
   </div>
 </section>
 
 <!-- WHAT TO EXPECT -->
 <section class="sec warm">
   <div class="sec-inner">
-    <h2>What you can <em>expect</em></h2>
+    <h2>What we <em>offer</em></h2>
     <dl class="gets">
-      <div><dt>Time to recover</dt><dd>We leave time between clients, including 30 minutes between massages. We cap hands-on work at 28 hours a week, and going past that is your call.</dd></div>
-      <div><dt>Clients who come back</dt><dd>About three in four of our appointments are with returning clients, so you can see your work make a difference.</dd></div>
-      <div><dt>A W-2 job</dt><dd>We pay half of your Social Security and Medicare taxes, and workers' comp covers you if you're hurt at work. Contractors usually carry that themselves.</dd></div>
-      <div><dt>Competitive commission</dt><dd>Providers start at 35–40%, depending on their role, often with an increase after the first 90 days. It's based on the full price of the service, not the discounted price, and you keep all of your tips.</dd></div>
-      <div><dt>Benefits</dt><dd>Paid time off for full-time and part-time staff, short-term disability for eligible full-time staff, yearly money for continuing education, and 40% off services and products.</dd></div>
+      <div><dt>Time between clients</dt><dd>We don't book you back to back. Massages have 30 minutes between them, and hands-on time is capped at 28 hours a week unless you want more.</dd></div>
+      <div><dt>Regular clients</dt><dd>About three in four of our appointments are with returning clients.</dd></div>
+      <div><dt>W-2 employment</dt><dd>We pay half of your Social Security and Medicare taxes and cover you with workers' comp. Contractors usually pay for those themselves.</dd></div>
+      <div><dt>Competitive commission</dt><dd>Providers start at 35–40% depending on the role, and that often goes up after the first 90 days. We calculate it on the full price of the service, even if the client has a discount. You keep 100% of your tips.</dd></div>
+      <div><dt>Benefits</dt><dd>Paid time off for full-time and part-time staff, short-term disability for eligible full-time staff, a yearly continuing education allowance, and 40% off services and products.</dd></div>
     </dl>
-    <p class="fine">Some benefits have waiting periods. We'll go over the details when we talk.</p>
+    <p class="fine">Some benefits have a waiting period.</p>
   </div>
 </section>
 
@@ -201,32 +206,32 @@
         <h3>Massage Therapists</h3>
         <p class="role-status open">Accepting applications</p>
       </div>
-      <p>You're licensed in NC. We offer everything from Swedish to Ashiatsu.</p>
+      <p>NC massage license required. Our services include therapeutic, sports, prenatal, and Ashiatsu massage.</p>
       <a class="btn-outline" href="mailto:info@auroraflow.com?subject=Massage%20Therapist%20application" aria-label="Apply for Massage Therapist by email">Apply</a>
     </div>
     <div class="role">
       <div>
         <h3>Estheticians</h3>
-        <p class="role-status">Introductions welcome</p>
+        <p class="role-status">Open to inquiries</p>
       </div>
-      <p>You're licensed in NC and comfortable working with every skin tone.</p>
-      <a class="btn-outline" href="mailto:info@auroraflow.com?subject=Esthetician%20introduction" aria-label="Introduce yourself as an esthetician by email">Say Hello</a>
+      <p>NC esthetician license required. Our services include facials and gender-affirming waxing.</p>
+      <a class="btn-outline" href="mailto:info@auroraflow.com?subject=Esthetician%20introduction" aria-label="Introduce yourself as an esthetician by email">Email Us</a>
     </div>
     <div class="role">
       <div>
         <h3>Front Desk</h3>
-        <p class="role-status">Introductions welcome</p>
+        <p class="role-status">Open to inquiries</p>
       </div>
-      <p>You're the first person clients meet, and you stay kind on a busy day.</p>
-      <a class="btn-outline" href="mailto:info@auroraflow.com?subject=Front%20Desk%20introduction" aria-label="Introduce yourself for front desk work by email">Say Hello</a>
+      <p>You'd welcome clients, answer calls and texts, book appointments, and handle checkout.</p>
+      <a class="btn-outline" href="mailto:info@auroraflow.com?subject=Front%20Desk%20introduction" aria-label="Introduce yourself for front desk work by email">Email Us</a>
     </div>
     <div class="role">
       <div>
         <h3>Other Providers</h3>
         <p class="role-status open">Always open to hearing from you</p>
       </div>
-      <p>We want to grow beyond massage, skincare, and acupuncture. You might be a somatic therapist, OT, PT, pelvic floor specialist, nutritionist, doula, or yoga teacher. Do something else? Tell us.</p>
-      <a class="btn-outline" href="mailto:info@auroraflow.com?subject=Wellness%20provider%20introduction" aria-label="Introduce your wellness practice by email">Say Hello</a>
+      <p>We'd love to add more services beyond massage, skincare, and acupuncture, like somatic therapy, occupational or physical therapy, pelvic floor therapy, nutrition, doula care, or yoga. If you do something else, tell us about it.</p>
+      <a class="btn-outline" href="mailto:info@auroraflow.com?subject=Wellness%20provider%20introduction" aria-label="Introduce your wellness practice by email">Email Us</a>
     </div>
   </div>
 </section>
@@ -234,8 +239,8 @@
 <!-- APPLY -->
 <section class="sec apply" id="apply">
   <div class="sec-inner">
-    <h2>Start with a <em>conversation</em></h2>
-    <p>Send your resume and a few lines about yourself to <a href="mailto:info@auroraflow.com?subject=Job%20application">info@auroraflow.com</a>. No resume ready? Text us at <a href="tel:9192299555" style="white-space:nowrap">(919) 229-9555</a>. We'll find a time to talk. If you're a provider, there's a hands-on session after that.</p>
+    <h2>How to <em>apply</em></h2>
+    <p>Email your resume and a little about yourself to <a href="mailto:info@auroraflow.com?subject=Job%20application">info@auroraflow.com</a>. Questions? Call or text us at <a href="tel:9192299555" style="white-space:nowrap">(919) 229-9555</a>. If it seems like a good fit, we'll set up an interview. Providers will also do a hands-on session with us.</p>
     <div class="page-hero-actions">
       <a class="btn-light" href="mailto:info@auroraflow.com?subject=Job%20application">Email Your Application</a>
     </div>

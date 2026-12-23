@@ -36,6 +36,7 @@
 - [About](https://www.auroraflow.com/about): Our story and mission.
 - [Services](https://www.auroraflow.com/services): Full list of massage, facial, waxing, and bodywork services, with pricing.
 - [Team](https://www.auroraflow.com/team): Licensed massage therapists and estheticians, with individual bios.
+- [Careers](https://www.auroraflow.com/careers): Roles, what we offer our team, and how to apply.
 - [Memberships](https://www.auroraflow.com/memberships): Monthly membership plans for individuals and businesses.
 - [Pay What You Can](https://www.auroraflow.com/pay-what-you-can): Sliding-scale pricing days to make wellness accessible.
 - [Community Fund](https://www.auroraflow.com/community-fund): Financial assistance program removing cost barriers to care.

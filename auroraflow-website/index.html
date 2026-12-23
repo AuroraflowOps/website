@@ -224,7 +224,10 @@
         margin-bottom: calc(-1 * var(--hg-half));
         position: relative; z-index: 1;
       }
-      .testimonials {
+      /* section.testimonials outranks the base .testimonials padding set later
+         in this file; --hg-half is repeated because it's scoped to .home-hero */
+      section.testimonials {
+        --hg-half: calc((min(1200px, 100vw) - 2 * var(--space-page-x)) * 7 / 32);
         padding-top: calc(var(--space-section-y) + var(--hg-half));
       }
     }

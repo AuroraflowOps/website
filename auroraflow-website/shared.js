@@ -40,6 +40,8 @@
       gtag('event', 'begin_checkout', { event_category: 'membership', link_url: href });
     } else if (href.indexOf('tel:') === 0) {
       gtag('event', 'phone_click', { event_category: 'contact', link_url: href });
+    } else if (href.indexOf('sms:') === 0) {
+      gtag('event', 'text_click', { event_category: 'contact', link_url: href });
     } else if (href.indexOf('mailto:') === 0) {
       gtag('event', 'email_click', { event_category: 'contact', link_url: href });
     }
@@ -459,6 +461,65 @@
   }
 })();
 
+/* ── Mobile call/text button ──
+   Phone icon beside the gift icon in the mobile nav. Tapping it offers Call
+   or Text; each is a plain tel:/sms: link, so the phone's own app opens. */
+(function () {
+  var PHONE = '+19198323416';
+  var PHONE_LABEL = '(919) 832-3416';
+  function icon(paths) {
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths + '</svg>';
+  }
+  var PHONE_SVG = icon('<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>');
+  var TEXT_SVG = icon('<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>');
+
+  function addContactButton() {
+    var wrap = document.querySelector('.nav-mobile-actions');
+    if (!wrap || wrap.querySelector('.nav-call-mobile')) return;
+
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'nav-call-mobile';
+    btn.setAttribute('aria-label', 'Call or text us');
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', 'navContactMenu');
+    btn.innerHTML = PHONE_SVG;
+
+    var menu = document.createElement('div');
+    menu.className = 'nav-contact-menu';
+    menu.id = 'navContactMenu';
+    menu.hidden = true;
+    menu.innerHTML =
+      '<p>' + PHONE_LABEL + '</p>' +
+      '<a href="tel:' + PHONE + '">' + PHONE_SVG + 'Call us</a>' +
+      '<a href="sms:' + PHONE + '">' + TEXT_SVG + 'Text us</a>';
+
+    wrap.insertBefore(menu, wrap.firstChild);
+    wrap.insertBefore(btn, menu);
+
+    function setOpen(open) {
+      menu.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+    }
+    btn.addEventListener('click', function () { setOpen(menu.hidden); });
+    menu.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('click', function (e) {
+      if (!menu.hidden && !menu.contains(e.target) && !btn.contains(e.target)) setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !menu.hidden) { setOpen(false); btn.focus(); }
+    });
+  }
+
+  /* registered after the gift button block, which creates .nav-mobile-actions */
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', addContactButton);
+  } else {
+    addContactButton();
+  }
+})();
 
 /* ── DESIGN AUDIT: scroll reveal (X3) + article reading progress (JD3) ── */
 (function () {

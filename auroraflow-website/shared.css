@@ -223,6 +223,39 @@ button:focus-visible,
      a flex child of nav, throwing off justify-content: space-between */
   .nav-mobile-actions { display: none; }
 }
+/* call/text button + its small menu (injected by shared.js, mobile only) */
+.nav-mobile-actions { position: relative; }
+.nav-call-mobile {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0; padding: 0;
+  background: var(--deep); color: #faf7f2; border: none; cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.nav-call-mobile svg { width: 17px; height: 17px; }
+.nav-call-mobile:hover, .nav-call-mobile[aria-expanded="true"] { background: var(--spark); color: var(--dark); }
+.nav-contact-menu {
+  position: absolute; top: calc(100% + 12px); left: 0;
+  width: 190px; padding: 8px; background: #fff;
+  border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-lift);
+}
+.nav-contact-menu[hidden] { display: none; }
+.nav-contact-menu p {
+  padding: 6px 12px 8px; font-size: 14px; color: var(--muted);
+}
+.nav-contact-menu a {
+  display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 12px;
+  border-radius: var(--radius-sm); font-size: 17px; font-weight: 500;
+  color: var(--dark); text-decoration: none;
+}
+.nav-contact-menu a:hover, .nav-contact-menu a:active { background: rgba(28,24,22,0.06); }
+.nav-contact-menu svg { width: 19px; height: 19px; color: var(--accent2); flex-shrink: 0; }
+/* four controls beside the logo: tighten so they fit narrow phones */
+@media (max-width: 480px) {
+  .nav-logo-img { height: min(46px, calc((100vw - 226px) * 0.29)); }
+  .nav-mobile-actions { gap: 6px; margin-right: 2px; }
+  .nav-call-mobile, .nav-gift-mobile, .nav-book-mobile { width: 40px; height: 40px; }
+}
 
 /* hamburger */
 .nav-hamburger {

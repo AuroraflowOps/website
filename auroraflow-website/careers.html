@@ -34,7 +34,11 @@
     .reflect .cite { font-size: 14px; margin: 16px 0 36px; }
     .reflect a:not([class]) { color: var(--accent); }
 
-    /* what you get */
+    /* how we work */
+    .apart { display: grid; grid-template-columns: 1fr 1fr; gap: 40px clamp(40px, 7vw, 96px); margin-top: 32px; }
+    .apart h3 { font-size: 27px; margin-bottom: 8px; }
+
+    /* pay and protection */
     .gets { margin-top: 32px; }
     .gets > div { display: grid; grid-template-columns: 1fr 1.6fr; gap: 6px 40px; align-items: baseline; padding: 20px 0; border-top: 1px solid var(--border); }
     .gets dt { font-family: var(--serif); font-size: 24px; line-height: 1.25; color: var(--dark); }
@@ -60,19 +64,19 @@
 
     @media (max-width: 860px) {
       .why { grid-template-columns: 1fr; }
-      .role, .gets > div { grid-template-columns: 1fr; }
+      .role, .apart, .gets > div { grid-template-columns: 1fr; }
       .role .btn-outline { justify-self: start; }
     }
   </style>
 <script>window.Mangomint = window.Mangomint || {}; window.Mangomint.CompanyId = 814946;</script><script src="https://booking.mangomint.com/app.js" async></script>
-  <meta name="description" content="We built Auroraflow for bodyworkers. W-2 massage and skincare jobs in downtown Durham, NC, with paid time off and a limit on hands-on hours.">
+  <meta name="description" content="We built Auroraflow for bodyworkers. W-2 massage and skincare jobs in downtown Durham, NC, with paid time off and 30 minutes between massages.">
   <link rel="canonical" href="https://www.auroraflow.com/careers">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <meta name="theme-color" content="#0c0e1d">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Auroraflow">
   <meta property="og:title" content="Careers | Auroraflow">
-  <meta property="og:description" content="We built Auroraflow for bodyworkers. W-2 massage and skincare jobs in downtown Durham, NC, with paid time off and a limit on hands-on hours.">
+  <meta property="og:description" content="We built Auroraflow for bodyworkers. W-2 massage and skincare jobs in downtown Durham, NC, with paid time off and 30 minutes between massages.">
   <meta property="og:url" content="https://www.auroraflow.com/careers">
   <meta property="og:image" content="https://www.auroraflow.com/assets/img/auroraflow-house-exterior.webp">
   <meta name="twitter:card" content="summary_large_image">
@@ -138,7 +142,7 @@
   </div>
   <div class="page-hero-content">
     <p class="section-label">Careers</p>
-    <h1>We built this for <em>bodyworkers.</em></h1>
+    <h1>You're good at this.<br><em>You should be treated that way.</em></h1>
     <p>Auroraflow is a queer-owned massage and skincare center in downtown Durham. We're always looking for talented people.</p>
     <div class="page-hero-actions">
       <a class="btn-light" href="careers#roles">See Roles</a>
@@ -152,12 +156,24 @@
 <section class="sec warm">
   <div class="sec-inner why">
     <div>
-      <h2>Care for the people <em>giving the care</em></h2>
-      <p>We started Auroraflow because we believe wellness is a human right. We can't say that to our clients and then wear out the people taking care of them.</p>
-      <p>This industry does that a lot. Therapists get hired as contractors, booked back to back, and left on their own when their hands give out.</p>
-      <p>So we hire employees. We limit hands-on hours. We pay for time off. And if a client crosses a line, we're on your side.</p>
+      <h2>We built this for <em>bodyworkers</em></h2>
+      <p>Maybe you're booked back to back with people you'll never see again. Maybe your hands hurt and nobody has asked. Maybe you're one person at work and another at home.</p>
+      <p>We started Auroraflow because we believe wellness is a human right. That has to include you.</p>
     </div>
     <img src="assets/img/64e67a8cbf913d0e30ae9d25_Auroraflow-Massage-Pronouns-Workplace-LGBTQ-Business.webp" width="1200" height="1297" alt="A ceramic bowl of colorful pronoun pins at Auroraflow" loading="lazy" />
+  </div>
+</section>
+
+<!-- HOW WE WORK -->
+<section class="sec warm" style="padding-top:0">
+  <div class="sec-inner">
+    <h2>How we <em>work</em></h2>
+    <div class="apart">
+      <div><h3>You get time to recover.</h3><p>We schedule 30 minutes between massages, so you can reset the room, drink some water, and rest your hands. On a full day, you can block off time for a break.</p></div>
+      <div><h3>You know your limits. We listen.</h3><p>We cap hands-on work at 28 hours a week, and going past that is always your call. If you're hurting or burning out, we'll look at your schedule with you and find something that works.</p></div>
+      <div><h3>You see people more than once.</h3><p>About three in four of our appointments are with returning clients. You get to learn what someone's body needs and see it change.</p></div>
+      <div><h3>We're on your side.</h3><p>If a client is sexually inappropriate, end the session and leave. You won't be penalized, and you'll still be paid in full.</p></div>
+    </div>
   </div>
 </section>
 
@@ -166,24 +182,23 @@
   <div class="sec-inner">
     <blockquote>"We can't push back on wellness systems built on racism, classism, and exploitation while recreating those same dynamics inside our own walls."</blockquote>
     <p class="cite">From <a href="values">our values letter</a></p>
-    <p>Many of our clients come here because other spas didn't feel made for them. It helps when the person caring for them already gets it. That's why building a team that reflects our community is a priority, and why we'd especially love to hear from you if you're queer, trans, Black, Indigenous, Latine, or a person of color.</p>
+    <p>You don't have to leave part of yourself in the car here. Building a team that reflects our community is a priority, and we'd especially love to hear from you if you're queer, trans, Black, Indigenous, Latine, or a person of color.</p>
   </div>
 </section>
 
 <!-- DETAILS -->
 <section class="sec warm">
   <div class="sec-inner">
-    <h2>What <em>you get</em></h2>
+    <h2>Pay and <em>protection</em></h2>
     <dl class="gets">
       <div><dt>A W-2 job</dt><dd>We pay half of your Social Security and Medicare taxes, and workers' comp covers you if you're hurt at work. Contractors usually carry all of that themselves.</dd></div>
-      <div><dt>A limit on hands-on hours</dt><dd>28 a week, unless you tell us you want more. You'll have buffer time between sessions, too.</dd></div>
+      <div><dt>Commission and tips</dt><dd>You keep all of your tips. We review your commission rate for an increase after your first 90 days.</dd></div>
       <div><dt>Paid time off</dt><dd>You start earning it on day one, whether you're full-time or part-time.</dd></div>
       <div><dt>Short-term disability</dt><dd>We pay for it for eligible full-time staff. If you're sick or injured outside of work, it replaces part of your income.</dd></div>
-      <div><dt>Commission and all of your tips</dt><dd>You also get 40% off services and products, and money each year for continuing education.</dd></div>
-      <div><dt>Clients who come back</dt><dd>About three in four of our appointments are with returning clients, so you won't be starting from nothing.</dd></div>
-      <div><dt>The right to walk out</dt><dd>If a client is sexually inappropriate, end the session and leave. You'll still be paid in full.</dd></div>
+      <div><dt>Continuing education</dt><dd>You get money each year for classes and certifications, starting at your first anniversary.</dd></div>
+      <div><dt>Care for yourself</dt><dd>Take 40% off services and products from your first day.</dd></div>
     </dl>
-    <p class="fine">Some benefits start after 90 days or your first year. We'll go over the details when we talk.</p>
+    <p class="fine">Some benefits have waiting periods. We'll go over the details when we talk.</p>
   </div>
 </section>
 
@@ -229,7 +244,7 @@
 <!-- APPLY -->
 <section class="sec apply" id="apply">
   <div class="sec-inner">
-    <h2>Say <em>hello</em></h2>
+    <h2>Start with a <em>conversation</em></h2>
     <p>Send your resume and a few lines about yourself to <a href="mailto:info@auroraflow.com?subject=Job%20application">info@auroraflow.com</a>. No resume ready? Text us at <a href="tel:9192299555" style="white-space:nowrap">(919) 229-9555</a>. We'll find a time to talk. If you're a provider, there's a hands-on session after that.</p>
     <div class="page-hero-actions">
       <a class="btn-light" href="mailto:info@auroraflow.com?subject=Job%20application">Email Your Application</a>

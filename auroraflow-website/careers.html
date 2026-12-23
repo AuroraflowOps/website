@@ -33,7 +33,13 @@
     .reflect .sec-inner { max-width: 760px; }
     .reflect h2 { color: var(--cream); }
     .reflect p { color: rgba(250,247,242,0.88); font-size: 17.5px; }
-    .reflect p + p { margin-top: 18px; }
+    .reflect ul { list-style: none; margin-top: 26px; }
+    .reflect li { color: rgba(250,247,242,0.88); padding: 14px 0; border-top: 1px solid rgba(250,247,242,0.2); }
+    .reflect strong { font-weight: 500; color: var(--cream); }
+
+    /* what makes us different */
+    .apart { display: grid; grid-template-columns: 1fr 1fr; gap: 40px clamp(40px, 7vw, 96px); margin-top: 36px; }
+    .apart h3 { font-size: 26px; margin-bottom: 8px; }
 
     /* what we offer */
     .offer { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 48px; }
@@ -75,18 +81,18 @@
       .steps { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 540px) {
-      .offer, .steps { grid-template-columns: 1fr; }
+      .offer, .steps, .apart { grid-template-columns: 1fr; }
     }
   </style>
 <script>window.Mangomint = window.Mangomint || {}; window.Mangomint.CompanyId = 814946;</script><script src="https://booking.mangomint.com/app.js" async></script>
-  <meta name="description" content="Work at Auroraflow, a queer-owned massage and skincare center in downtown Durham, NC. See what we offer our team, who we hire, and how to apply.">
+  <meta name="description" content="Work at Auroraflow, a queer-owned massage and skincare center in downtown Durham, NC. W-2 jobs with paid time off, and a team that reflects our community.">
   <link rel="canonical" href="https://www.auroraflow.com/careers">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <meta name="theme-color" content="#0c0e1d">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Auroraflow">
   <meta property="og:title" content="Careers | Auroraflow">
-  <meta property="og:description" content="Work at Auroraflow, a queer-owned massage and skincare center in downtown Durham, NC. See what we offer our team, who we hire, and how to apply.">
+  <meta property="og:description" content="Work at Auroraflow, a queer-owned massage and skincare center in downtown Durham, NC. W-2 jobs with paid time off, and a team that reflects our community.">
   <meta property="og:url" content="https://www.auroraflow.com/careers">
   <meta property="og:image" content="https://www.auroraflow.com/assets/img/auroraflow-house-exterior.webp">
   <meta name="twitter:card" content="summary_large_image">
@@ -152,8 +158,8 @@
   </div>
   <div class="page-hero-content">
     <p class="section-label">Careers</p>
-    <h1>Do your best work.<br><em>Be yourself doing it.</em></h1>
-    <p>Join a queer-owned massage and skincare team in downtown Durham.</p>
+    <h1>Come <em>work with us.</em></h1>
+    <p>We're a queer-owned massage and skincare center in an old teal house in downtown Durham, and we're always looking for good people.</p>
     <div class="page-hero-actions">
       <a class="btn-light" href="careers#roles">See Roles</a>
       <a class="btn-ghost" href="careers#apply">How to Apply</a>
@@ -166,49 +172,66 @@
 <section class="sec warm">
   <div class="sec-inner why">
     <div>
-      <h2>Care for the people <em>who give it</em></h2>
-      <p>We believe wellness is a human right. That has to include the people providing the care, so we work to run a business where providers and clients alike are valued, respected, and supported.</p>
-      <p>Our clients come to us because they can show up as they are. We want the same for you.</p>
-      <p>You'd be joining a team of massage therapists, estheticians, and front desk staff in a historic Durham house, with treatment rooms painted by local muralists. <a href="team">Meet the team</a> or <a href="values">read our values letter</a>.</p>
+      <h2>Our team should <em>look like Durham</em></h2>
+      <p>A lot of our clients have walked into a spa and felt like it wasn't made for them. Plenty of people who work in this field have felt that too. It matters who's in the room when someone is trusting you with their body.</p>
+      <p>So we make it a priority to build and keep a staff that reflects our community. If you're queer, trans, Black, Indigenous, Latine, or a person of color, we especially hope you'll apply.</p>
+      <p><a href="team">Meet the team</a>, or <a href="values">read our values letter</a> to see how we try to live this, including where we're still learning.</p>
     </div>
-    <img src="assets/img/64e67a8cbf913d0e30ae9d25_Auroraflow-Massage-Pronouns-Workplace-LGBTQ-Business.webp" width="1200" height="1297" alt="A ceramic bowl of colorful pronoun pins at the Auroraflow front desk" loading="lazy" />
+    <img src="assets/img/64e67a8cbf913d0e30ae9d25_Auroraflow-Massage-Pronouns-Workplace-LGBTQ-Business.webp" width="1200" height="1297" alt="A ceramic bowl of colorful pronoun pins at Auroraflow" loading="lazy" />
   </div>
 </section>
 
-<!-- REPRESENTATION -->
+<!-- W-2 -->
 <section class="sec reflect">
   <div class="sec-inner">
-    <h2>A team that <em>reflects our community</em></h2>
-    <p>Building and keeping a staff that reflects Durham is a priority for us. Clients feel safer when they can see themselves in the people caring for them, and our work is better for it.</p>
-    <p>That's why we actively reach out to, and strongly encourage applications from, LGBTQIA+ people and Black, Indigenous, Latine, and other people of color. The wellness industry has too often left our communities out, as clients and as professionals. You belong here.</p>
+    <h2>You'd be an employee, <em>not a contractor</em></h2>
+    <p>Many massage and skincare jobs are 1099 contract work. We hire our massage therapists, estheticians, and front desk staff as W-2 employees. Here's why that matters:</p>
+    <ul>
+      <li><strong>We pay half of your Social Security and Medicare taxes.</strong> Contractors cover both halves themselves.</li>
+      <li><strong>Taxes come out of each paycheck,</strong> so you aren't setting money aside for quarterly payments on what you earn here.</li>
+      <li><strong>You're covered by workers' compensation</strong> if you get hurt on the job, which matters when your body is how you make a living.</li>
+      <li><strong>You have protections contractors usually don't,</strong> like minimum wage, overtime, and unemployment insurance.</li>
+      <li><strong>You get benefits,</strong> including paid time off, even if you're part-time.</li>
+    </ul>
   </div>
 </section>
 
 <!-- OFFER -->
 <section class="sec cream">
   <div class="sec-inner">
-    <h2>What you can <em>expect from us</em></h2>
-    <p class="sec-lead">This work is physical and personal. These are the commitments we make so you can keep doing it for a long time.</p>
-    <div class="offer reveal-grid">
-      <div><h3>Your body is protected</h3><p>Hands-on time is capped at 28 hours a week unless you agree to more, with buffer time between sessions.</p></div>
-      <div><h3>Schedules come early</h3><p>We post schedules at least four weeks ahead and rotate weekend shifts so they're shared fairly.</p></div>
-      <div><h3>You keep your tips</h3><p>Providers earn commission on services and keep 100% of their tips. Payday is every other Friday.</p></div>
-      <div><h3>Paid time off for everyone</h3><p>Full-time or part-time, you earn one hour of PTO for every 30 hours worked, starting on day one. You can use it after your first 90 days.</p></div>
-      <div><h3>Support to keep learning</h3><p>From your first anniversary, you get a yearly allowance toward continuing education.</p></div>
-      <div><h3>Care for you, too</h3><p>Take 40% off services and products from your first day. Optional supplemental insurance is available through Aflac.</p></div>
-      <div><h3>Your boundaries hold</h3><p>If a client crosses a line, you can end the session on the spot. You won't be penalized, and you'll still be paid for it.</p></div>
-      <div><h3>Time when life happens</h3><p>After six months, you can take up to 12 weeks of unpaid, job-protected leave for a new child, a serious illness, or family care.</p></div>
-      <div><h3>We talk first</h3><p>If something isn't working, we start with a conversation and look for a fix together.</p></div>
+    <h2>Pay and <em>benefits</em></h2>
+    <div class="offer reveal-grid" style="margin-top:32px">
+      <div><h3>Commission plus tips</h3><p>Providers earn commission on every service and keep 100% of their tips. Your rate is reviewed for an increase after your first 90 days.</p></div>
+      <div><h3>Paid time off</h3><p>Full-time or part-time, you earn an hour of PTO for every 30 hours worked. For providers, that's hours spent giving services.</p></div>
+      <div><h3>Short-term disability</h3><p>We pay for this coverage for eligible full-time staff. It replaces part of your income if an illness or injury outside of work keeps you from working.</p></div>
+      <div><h3>Continuing education</h3><p>Starting at your first anniversary, you get money each year toward classes and certifications.</p></div>
+      <div><h3>40% off</h3><p>That's for services and products, from your first day. Please get massages too.</p></div>
+      <div><h3>Job-protected leave</h3><p>After six months, you can take up to 12 unpaid weeks for a new child, a serious illness, or to care for family.</p></div>
     </div>
-    <p class="fine">This is a summary for W-2 employees. Eligibility and details are set out in our employee handbook and plan documents, and may change.</p>
+    <p class="fine">Optional supplemental insurance is also available through Aflac, paid by the employee. This is a summary for W-2 employees. Some benefits start after your first 90 days. Eligibility and details are in our employee handbook and plan documents, and may change.</p>
+  </div>
+</section>
+
+<!-- APART -->
+<section class="sec warm">
+  <div class="sec-inner">
+    <h2>What makes this place <em>different</em></h2>
+    <div class="apart">
+      <div><h3>We're careful with your body.</h3><p>No more than 28 hands-on hours a week unless you agree to it, with buffer time between sessions.</p></div>
+      <div><h3>We back you up.</h3><p>If a client makes sexual comments or touches you inappropriately, you can end the session and walk out. You won't be penalized, and you'll be paid for the full service.</p></div>
+      <div><h3>There are clients here already.</h3><p>About three in four of our appointments are with returning clients, and more than 150 people are members. You won't be starting from zero.</p></div>
+      <div><h3>You can plan your life.</h3><p>Schedules go up at least four weeks ahead, and we rotate weekend shifts so the same people aren't always carrying them.</p></div>
+      <div><h3>Care reaches more people, and you still get paid.</h3><p>On <a href="pay-what-you-can">Pay What You Can</a> days, clients choose their price. Providers earn their normal pay.</p></div>
+      <div><h3>It doesn't look like every other spa.</h3><p>We're in a house built around 1900, with treatment rooms painted by local muralists.</p></div>
+    </div>
   </div>
 </section>
 
 <!-- ROLES: to open or close a role, change its status line (class "role-status open" = accepting applications) -->
-<section class="sec warm" id="roles">
+<section class="sec cream" id="roles">
   <div class="sec-inner">
     <h2>Who we <em>hire</em></h2>
-    <p class="sec-lead">We're always looking for talented people who share our values. Even if we don't have an opening for your role today, we'd love to hear from you.</p>
+    <p class="sec-lead">We're always looking for talented people. Even if we don't have an opening for you today, we'd love to know you're out there.</p>
 
     <div class="role">
       <div>
@@ -278,11 +301,11 @@
 </section>
 
 <!-- PROCESS -->
-<section class="sec cream">
+<section class="sec warm">
   <div class="sec-inner">
     <h2>How hiring <em>works</em></h2>
     <ol class="steps" style="margin-top:36px">
-      <li><h3>Say hello</h3>Email us your resume and a few lines about you.</li>
+      <li><h3>Say hello</h3>Email your resume and a few lines about you. No resume handy? Text us.</li>
       <li><h3>Talk with us</h3>We'll get to know each other and talk through schedule, pay, and fit.</li>
       <li><h3>Show your work</h3>Providers give a hands-on session so we can experience your approach.</li>
       <li><h3>Settle in</h3>You'll get an orientation, then a review at 90 days to talk about how it's going.</li>
